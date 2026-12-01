@@ -27,6 +27,13 @@ This rule has no exceptions, for any drawing made from what the user gave: plans
 
 Read `references/check-against-source.md` before drawing anything from plans, photos or a brief.
 
+## Proposals go on their own layer
+Anything Claude proposes that the user must check before it counts (a layout, a move, a guess at a position) goes into the drawing on its own design layer, never only as a picture.
+1. Make a layer named `Claude proposal` with the date and what it is, such as `Claude proposal 2026-12-01 bars`. Ask the scale of the layer it sits beside and match it.
+2. Draw or place the proposal on that layer, beside the real objects, which stay where they are.
+3. Tell the user the layer name, and that they can show, hide or grey it to compare.
+4. When the user accepts, move the objects to the real layer they name and read them back. When they reject, delete the layer's objects only after a yes.
+
 ## Which tool for what
 Read `references/tools.md` for every area and when to use it. In short: `read_drawing` and `look` to see; `draw` and `edit_shapes` for plain shapes; `place` for TIC objects; the change tools for their settings; `drawing_settings` for units, scale and georeference; `organise` for layers, classes, sheets and viewports; `suite_jobs` for the TIC menu commands; `event_calculator` for planning figures; `read_manual` for how any TIC tool or report works.
 

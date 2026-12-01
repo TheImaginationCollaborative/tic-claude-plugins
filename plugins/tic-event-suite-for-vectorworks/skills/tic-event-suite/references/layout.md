@@ -26,4 +26,4 @@ Get these from the user or the Event Brief before proposing a layout:
 ## Check as you go
 - Look after each stage and say what you see.
 - Point out anything that may block an emergency route or a gate, as something for the user to check. It is never a safety approval.
-- Claude proposes; the user decides.
+- Claude proposes; the user decides. Every proposal goes on its own `Claude proposal` layer beside the real drawing, as SKILL.md says, until the user accepts it.
