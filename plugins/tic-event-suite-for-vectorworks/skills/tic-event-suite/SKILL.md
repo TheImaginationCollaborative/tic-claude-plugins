@@ -17,12 +17,13 @@ The TIC Event Suite connector works on the drawing in front in the user's own Ve
 
 ## Check, draw, recheck: never assume it is right
 This rule has no exceptions, for any drawing made from what the user gave: plans, elevations, sketches, photos, a written brief or a site walk.
-1. Read every page and image the user gave before drawing anything. Make a source list: every size, level, height, pitch, count, material, opening and position, each with the page or photo it came from.
-2. Say what the source does not settle: a size a photo cannot give, two pages that disagree, a missing level. Ask. Never fill a gap with a guess; if the user says go on, mark it assumed in the list.
+1. Read every page and image the user gave before drawing anything. Check each page's scale against one size written on it before measuring anything off it. Make a source list: every size, level, height, pitch, count, material, opening and position, each with the page or photo it came from.
+2. Say what the source does not settle: a size a photo cannot give, two pages that disagree, a missing level. Ask. Never fill a gap with a guess; if the user says go on, mark it assumed in the list and on the drawing.
 3. Before using a Vectorworks object or tool for the first time in a conversation, read its own help page: `suite_jobs vw_help` to search, then read the page. Work from what the manual says the inputs mean, not from memory.
 4. Draw in parts. After each part, check it against the source list by number (`organise check`, `edit_shapes settings`, `read_drawing`) and by eye: make the same view the source shows, plan, each elevation or a section, `look` at it, and set it beside the source page.
 5. Before saying it is done, go through the whole source list again: each line with the figure the drawing reads and the figure the source gives, pass or fail. Show the user that list. Fix every fail and check it again.
-6. Never say a part is finished, matched or right until it has been checked this way. A part not yet checked is called not checked.
+6. A reply saying a change was made is not proof. Read the object back and look at it. Take positions and sizes from Top/Plan view only; a 3D view gives wrong readings.
+7. Never say a part is finished, matched or right until it has been checked this way. A part not yet checked is called not checked.
 
 Read `references/check-against-source.md` before drawing anything from plans, photos or a brief.
 

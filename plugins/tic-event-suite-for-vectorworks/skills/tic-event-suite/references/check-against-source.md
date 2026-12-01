@@ -9,6 +9,8 @@ Read every page and image in full. Write the source list in the chat, one line p
 | Roof pitch, main | 7 degrees, low west, high east | North elevation, page 6 |
 | Roof edge, north | over the entry deck, to the deck edge | Floor plan dashed line, page 4 |
 
+**Check the scale before measuring.** Find one size written on the page, measure it, and compare. A plan printed to fit, a screenshot or a PDF page at the wrong size will be out. Say what you checked it against.
+
 Take it from every page, not the first one that answers. A roof is on the plan as a dashed line and on every elevation; a window is on the plan and on an elevation. Where two pages disagree, ask.
 
 From a photo or sketch, say what can be read and what cannot. A photo gives shape and count, rarely size: ask for one known size, such as a door height or a tent width, and scale from it, and say so.
@@ -30,4 +32,6 @@ Go down the source list again. For each line give the source figure, the drawing
 - A roof drawn to the outside of the walls, when the plan's dashed roof line ran out over a deck and 900 past each end.
 - A sloping wall that drew as a sliver: look at every sloping wall in 3D.
 - A section that drew only what the cut line crossed: look at every elevation and section after making it.
+- A door setting the reply said was changed, which had gone back by the next read: read every change back.
+- Positions read with a 3D view in front, 30 m out: read positions in Top/Plan.
 - Copies of 3D objects that went up instead of along: check the copies' positions.
