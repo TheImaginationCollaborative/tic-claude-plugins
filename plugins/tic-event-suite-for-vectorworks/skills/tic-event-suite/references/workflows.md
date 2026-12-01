@@ -7,6 +7,14 @@
 4. Ask whether the site needs a grid. If yes, draw or place the main items first, then suite_jobs grid_overlay so the grid covers them.
 5. Draw the boundary on its own layer if the user gives one.
 
+## A building from plans, photos or a brief
+1. Read `check-against-source.md`. Make the source list from every page and image; ask about every gap.
+2. Ask the scale and whether to georeference; set the layers and their floor levels.
+3. Read the Vectorworks help for each object before its first use: `suite_jobs vw_help`.
+4. Draw in this order, checking each against the source list by number and by eye before the next: walls, floors, openings, roof, decks and stairs, posts and footings.
+5. Make the plan, every elevation and the sections as viewports; look at each next to its source page.
+6. Go down the whole source list, pass or fail, and show it before saying it is done.
+
 ## A fence line with gates
 1. place a Fence Run along the points.
 2. place each Fence Gate on the run at its start point, with its width as length.

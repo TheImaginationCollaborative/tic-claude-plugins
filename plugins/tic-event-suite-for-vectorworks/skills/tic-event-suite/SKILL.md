@@ -15,6 +15,17 @@ The TIC Event Suite connector works on the drawing in front in the user's own Ve
 5. The first time in a conversation, tell the user that what Claude reads from their drawing, pictures included, passes through TIC's connector to Claude.
 6. Before a big change, ask the user to save the drawing. Tell them to check every result: Claude can get things wrong.
 
+## Check, draw, recheck: never assume it is right
+This rule has no exceptions, for any drawing made from what the user gave: plans, elevations, sketches, photos, a written brief or a site walk.
+1. Read every page and image the user gave before drawing anything. Make a source list: every size, level, height, pitch, count, material, opening and position, each with the page or photo it came from.
+2. Say what the source does not settle: a size a photo cannot give, two pages that disagree, a missing level. Ask. Never fill a gap with a guess; if the user says go on, mark it assumed in the list.
+3. Before using a Vectorworks object or tool for the first time in a conversation, read its own help page: `suite_jobs vw_help` to search, then read the page. Work from what the manual says the inputs mean, not from memory.
+4. Draw in parts. After each part, check it against the source list by number (`organise check`, `edit_shapes settings`, `read_drawing`) and by eye: make the same view the source shows, plan, each elevation or a section, `look` at it, and set it beside the source page.
+5. Before saying it is done, go through the whole source list again: each line with the figure the drawing reads and the figure the source gives, pass or fail. Show the user that list. Fix every fail and check it again.
+6. Never say a part is finished, matched or right until it has been checked this way. A part not yet checked is called not checked.
+
+Read `references/check-against-source.md` before drawing anything from plans, photos or a brief.
+
 ## Which tool for what
 Read `references/tools.md` for every area and when to use it. In short: `read_drawing` and `look` to see; `draw` and `edit_shapes` for plain shapes; `place` for TIC objects; the change tools for their settings; `drawing_settings` for units, scale and georeference; `organise` for layers, classes, sheets and viewports; `suite_jobs` for the TIC menu commands; `event_calculator` for planning figures; `read_manual` for how any TIC tool or report works.
 
