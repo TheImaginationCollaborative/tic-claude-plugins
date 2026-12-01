@@ -14,6 +14,7 @@ The TIC Event Suite connector works on the drawing in front in the user's own Ve
 4. Send one call at a time and wait for its answer. Two at once can leave the second unrun.
 5. The first time in a conversation, tell the user that what Claude reads from their drawing, pictures included, passes through TIC's connector to Claude.
 6. Before a big change, ask the user to save the drawing. Tell them to check every result: Claude can get things wrong.
+7. Work in the drawing in front. Open a blank drawing only when the user asks for one: Claude cannot close a drawing, and Vectorworks stops opening drawings at its limit. A new drawing's units are read from an area's `list` before anything is drawn.
 
 ## Check, draw, recheck: never assume it is right
 This rule has no exceptions, for any drawing made from what the user gave: plans, elevations, sketches, photos, a written brief or a site walk.
@@ -22,7 +23,7 @@ This rule has no exceptions, for any drawing made from what the user gave: plans
 3. Before using a Vectorworks object or tool for the first time in a conversation, read its own help page: `suite_jobs vw_help` to search, then read the page. Work from what the manual says the inputs mean, not from memory.
 4. Draw in parts. After each part, check it against the source list by number (`organise check`, `edit_shapes settings`, `read_drawing`) and by eye: make the same view the source shows, plan, each elevation or a section, `look` at it, and set it beside the source page.
 5. Before saying it is done, go through the whole source list again: each line with the figure the drawing reads and the figure the source gives, pass or fail. Show the user that list. Fix every fail and check it again.
-6. A reply saying a change was made is not proof. Read the object back and look at it. Take positions and sizes from Top/Plan view only; a 3D view gives wrong readings.
+6. A reply saying a change was made is not proof. Every draw, place and edit reply ends with what the connector read back from the drawing: layer, class, middle, size and height, set beside what was asked. A line starting CHECK FAILED means the drawing does not hold what was asked: fix it before anything else, and never call that part done. A read-back that matches only proves what was asked landed; check it against the source list too, and look at it. Take positions and sizes from Top/Plan view only; a 3D view gives wrong readings.
 7. Never say a part is finished, matched or right until it has been checked this way. A part not yet checked is called not checked.
 
 Read `references/check-against-source.md` before drawing anything from plans, photos or a brief.
