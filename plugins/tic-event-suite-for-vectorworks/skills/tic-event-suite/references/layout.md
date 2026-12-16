@@ -23,6 +23,19 @@ Get these from the user or the Event Brief before proposing a layout:
 7. Refresh Suite Data, then the reports the user wants.
 8. Sheets: grid sheets or viewports, then Update Sheets.
 
+## Amenities
+- Set toilets in rows with their door fronts in one straight line wherever the site allows: with every door shut, the fronts read as one line down the row. An amenity row does this by itself (Align: Front). An accessible or other unit placed beside a row goes with its door front on the same line.
+
+## Layout Guidance in the manual
+- Before laying out a TIC tool's objects, read that tool's Layout Guidance page with `read_manual`, searching its name and "layout guidance": Site Plans, Grid and Sheets, Markers, Fence Run, Fence Gate, Crowd Queue, Amenity, Food Truck, Tent, Generator, Infrastructure Point, Cable Ramp.
+- It is common practice, not a rule. Offer it as a suggestion; the user's own practice, local rules and the local authority come first. Give a published figure with the source the page names.
+
+## Entries, exits and callouts
+- Keep every entry, its lanes and its queue off roads, unless the user says the road is closed. If a layout needs a road closed, ask first.
+- Keep the lane emergency vehicles use clear, right through the site and at its gates.
+- No callout sits on a gate or an emergency exit, or in the way out of one. A gate's callout is at the end of its `length`, along its `rotation`: send it 12 m or more out from the fence, then look.
+- A food truck serves from one side. Look at which side its awning is on, and leave that side clear for its queue.
+
 ## Check as you go
 - Look after each stage and say what you see.
 - Point out anything that may block an emergency route or a gate, as something for the user to check. It is never a safety approval.

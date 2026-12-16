@@ -7,6 +7,12 @@
 4. Ask whether the site needs a grid. If yes, draw or place the main items first, then suite_jobs grid_overlay so the grid covers them.
 5. Draw the boundary on its own layer if the user gives one.
 
+## A base map under the site
+1. The drawing must be georeferenced. Lay a Geoimage over the site (drawing_settings geoimage), or give the area as x, y, width and depth.
+2. suite_jobs trace_site. TIC's server reads OpenStreetMap and Microsoft building footprints and the suite draws them on a Base Map layer with Vectorworks' own site objects: streets as Roadway (Poly), junctions and roundabouts as Roadway (Custom Curb) with curved kerbs, paths and car parks as Hardscape, lawns as Landscape Area, buildings as Massing Models, trees as Existing Trees. Where OpenStreetMap has no trees, TIC's server finds them on Google's aerial. Undo may take two presses: the lawns are redrawn in a step of their own. Tell the user the credits line it adds is there for the data licences.
+3. Trees still missing: look at the aerial, and send the ones you can see as trees [[x, y, canopy m], ...] with only [trees]. Say the species is not known.
+4. Run it again on the same layer only with the user's yes, as replace true: it takes out what is on that layer first.
+
 ## A building from plans, photos or a brief
 1. Read `check-against-source.md`. Make the source list from every page and image; ask about every gap.
 2. Ask the scale and whether to georeference; set the layers and their floor levels.
@@ -53,7 +59,7 @@ For an OBJ ask what one unit in the file is and pass units: mm, cm, m, in or ft.
 
 Check the size first. Run import_file with check true: it imports nothing. For a DXF or OBJ it reads the file's own width and depth; for a SketchUp file it reads the units the file is set to; for any other kind it says the size cannot be read yet. Put what it says to the customer and ask whether it is right for what the file is: a stadium 130 millimetres wide was drawn in the wrong units.
 
-After any import the answer gives the size it came in at. Say it to the customer and ask the same question. A wrong size means the file was drawn at that size: Modify > Scale Objects in Vectorworks puts it right. Edit > Undo does not take an import back.
+After any import the answer gives the size it came in at. Say it to the customer and ask the same question. A wrong size means the file was drawn at that size: Modify > Scale Objects in Vectorworks puts it right. One Edit > Undo takes a picture import back; Undo does not take a DXF or DWG import back, and for any other kind it is not proven, so save the drawing first.
 
 A file of 5 MB or more answers first with its megabytes and imports nothing. Tell the customer it can take from a few minutes to over half an hour and Vectorworks will not answer until it is done, wait for yes, then run it again with go true.
 
