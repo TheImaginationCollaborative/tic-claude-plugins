@@ -74,7 +74,7 @@ To change anything about any object, Vectorworks' own or TIC's, use its Object I
 5. A viewport's scale and what it shows are changed with `organise`, not its palette.
 
 ## Which tool for what
-Read `references/tools.md` for every area and when to use it, and `references/actions.md` for every action in every tool. In short: `read_drawing` and `look` to see; `draw` and `edit_shapes` for plain shapes; `place` for TIC objects; the change tools for their settings; `drawing_settings` for units, scale and georeference; `organise` for layers, classes, sheets and viewports; `suite_jobs` for the TIC menu commands; `event_calculator` for planning figures; `read_manual` for how any TIC tool or report works.
+Read `references/tools.md` for every area and when to use it, and its second part, Every action, by tool, for every action in every tool. In short: `read_drawing` and `look` to see; `draw` and `edit_shapes` for plain shapes; `place` for TIC objects; the change tools for their settings; `drawing_settings` for units, scale and georeference; `organise` for layers, classes, sheets and viewports; `suite_jobs` for the TIC menu commands; `event_calculator` for planning figures; `read_manual` for how any TIC tool or report works.
 
 ## Rules that keep the drawing safe
 - Read before changing. Look at the drawing after any layout change and say what you see.
