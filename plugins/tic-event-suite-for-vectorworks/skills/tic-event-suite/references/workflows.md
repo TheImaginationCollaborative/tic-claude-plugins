@@ -9,7 +9,7 @@
 
 ## A base map under the site
 1. The drawing must be georeferenced. Lay a Geoimage over the site (drawing_settings geoimage), or give the area as x, y, width and depth.
-2. suite_jobs trace_site. TIC's server reads OpenStreetMap and Microsoft building footprints and the suite draws them on a Base Map layer with Vectorworks' own site objects: streets as Roadway (Poly), junctions and roundabouts as Roadway (Custom Curb) with curved kerbs, paths and car parks as Hardscape, lawns as Landscape Area, buildings as Massing Models, trees as Existing Trees. Where OpenStreetMap has no trees, TIC's server finds them on Google's aerial. Undo may take two presses: the lawns are redrawn in a step of their own. Tell the user the credits line it adds is there for the data licences.
+2. suite_jobs trace_site. TIC's server reads a base map of roads, paths, lawns, buildings and trees, and the suite draws them on a Base Map layer with Vectorworks' own site objects: streets as Roadway (Poly), junctions and roundabouts as Roadway (Custom Curb) with curved kerbs, paths and car parks as Hardscape, lawns as Landscape Area, buildings as Massing Models, trees as Existing Trees. Where the base map has no trees, TIC's server finds them on the satellite photo. Undo may take two presses: the lawns are redrawn in a step of their own. Tell the user the credits line it adds is there for the data licences.
 3. Trees still missing: look at the aerial, and send the ones you can see as trees [[x, y, canopy m], ...] with only [trees]. Say the species is not known.
 4. Run it again on the same layer only with the user's yes, as replace true: it takes out what is on that layer first.
 
