@@ -58,6 +58,16 @@ Unless the customer names their own layers, run `organise overlay_layers` before
 2. Food trucks, merchandise and other vendors go on Event-Vendors. Fences, gates and barriers go on Event-Fencing. Everything else the event brings goes on Event-Overlay. Name the layer in every `place` call.
 3. Classes stay the suite's own. A TIC object sets its class itself.
 
+## Laying out an event from a sketch
+1. Bring the sketch in before placing anything. If it is not in Downloads, ask the user to save it there. Import it with `suite_jobs import_file` (a picture) or `import` with Import PDF, then `edit_shapes pin_picture` with four or more pairs spread round every side of the site: buildings, kerb corners or path ends the sketch and the aerial both show. Never fit a sketch by eye from a screenshot.
+2. Check the pinned sketch with `look` area and grid at each corner of the site. Every pair within 1 m, or pin it again. Then take every position off the pinned sketch, not off a picture.
+3. The base map covers at least 300 m beyond the event fence on every side. Size the satellite map to that first, then run `trace_site` with no area so it takes the whole map. Roads, drives, hardstand and paths on Venue-Hardscape; lawns and trees on Venue-Landscape; buildings on Venue-Buildings. Trees go over the whole traced area, never only inside the fence.
+4. Draw and label every existing feature the sketch names or shows, such as a skate park, grandstand or shelter.
+5. Place what the sketch shows as what it is: bins as bins, a bin station with its bins, entry lanes at the entry, a tent for anything that operates from one.
+6. Face things to the people using them: toilet doors, food truck serveries, bar fronts and the stage face the crowd. Read the facing back from the drawing after each turn.
+7. Every TIC object gets its callout, named for what it is. `look` at each one; move any that sits over an object or another callout.
+8. Before saying it is done, go through the sketch item by item, with a `look` picture beside it: each item placed, in the right spot and facing the right way, pass or fail. Show the user that list.
+
 ## Proposals go on their own layer
 Anything Claude proposes that the user must check before it counts (a layout, a move, a guess at a position) goes into the drawing on its own design layer, never only as a picture.
 1. Make a layer named `Claude proposal` with the date and what it is, such as `Claude proposal 2026-12-01 bars`. Ask the scale of the layer it sits beside and match it.
