@@ -27,7 +27,7 @@ Get these from the user or the Event Brief before proposing a layout:
 - Set toilets in rows with their door fronts in one straight line wherever the site allows: with every door shut, the fronts read as one line down the row. An amenity row does this by itself (Align: Front). An accessible or other unit placed beside a row goes with its door front on the same line.
 
 ## Layout Guidance in the manual
-- Before laying out a TIC tool's objects, read that tool's Layout Guidance page with `read_manual`, searching its name and "layout guidance": Site Plans, Grid and Sheets, Markers, Fence Run, Fence Gate, Crowd Queue, Amenity, Food Truck, Tent, Generator, Infrastructure Point, Cable Ramp.
+- Before laying out a TIC tool's objects, read that tool's Layout Guidance page with `read_manual`, searching its name and "layout guidance": Site Plans, Grid and Sheets, Markers, Fence Run, Fence Gate, Crowd Queue, Amenity, Food Truck, Tent, Generator, Infrastructure Point, Cable Ramp, Building, Stage. Each tool also has a Setting Up page: search its name and "setting up" before setting its fields.
 - It is common practice, not a rule. Offer it as a suggestion; the user's own practice, local rules and the local authority come first. Give a published figure with the source the page names.
 
 ## Entries, exits and callouts

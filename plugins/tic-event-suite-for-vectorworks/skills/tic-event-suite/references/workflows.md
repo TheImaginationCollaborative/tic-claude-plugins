@@ -3,7 +3,7 @@
 ## A new site plan
 1. open_blank_drawing, or confirm the user wants the drawing in front.
 2. Ask the scale; drawing_settings scale.
-3. Ask whether to georeference. If yes, ask the place and offer the coordinate systems used there; drawing_settings georeference with the user's choice.
+3. If the job has a site, georeference it there: drawing_settings georeference with the site's address or position and no epsg, so the usual grid for that place is used. Say which grid was used.
 4. Ask whether the site needs a grid. If yes, draw or place the main items first, then suite_jobs grid_overlay so the grid covers them.
 5. Draw the boundary on its own layer if the user gives one.
 
@@ -64,7 +64,9 @@ After any import the answer gives the size it came in at. Say it to the customer
 A file of 5 MB or more answers first with its megabytes and imports nothing. Tell the customer it can take from a few minutes to over half an hour and Vectorworks will not answer until it is done, wait for yes, then run it again with go true.
 
 ## The Event Brief from the portal
-To take the client's brief straight off the TIC client portal: suite_jobs sync_event_brief. With no event it lists the events this licence can sync; then run it with event. It answers the same way as the import: say what it will change, wait for yes, run again with go true.
+To take the client's brief straight off the TIC client portal: suite_jobs sync_event_brief. With no event it lists the events this licence can sync; then run it with event. It answers the same way as the import: say what it will change, wait for yes, run again with go true. It also links the drawing to that event and site, and its answer says so. A drawing already linked to another event is left as it is, and the answer names that event: tell the user.
 
 ## The Drawing Audit and Publish
 suite_jobs audit and suite_jobs publish both answer first with words for the customer. Say them word for word, wait for yes, then run again with go true. Publish needs reports run with html true first.
+
+The audit is kept on the customer's portal. The audit_report answer starts with a line to say to the customer: where the audit is kept. Say it, with its address. A drawing linked to an event keeps its audits with that event, on the event's Drawing Audit tab; a drawing with no link keeps them under Drawing Audits. To link a drawing, run sync_event_brief first. Each run is kept with its date and who ran it, and two runs of one drawing can be compared on the portal. An audit is only ever run here, on the drawing open in Vectorworks: the portal has no way to run one. If the answer has no such line, the customer's plan has no portal: give the report and say nothing about a portal.
